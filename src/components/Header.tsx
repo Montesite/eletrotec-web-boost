@@ -31,40 +31,36 @@ const Header = () => {
   };
 
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-background/95 backdrop-blur-md shadow-md" : "bg-background"
-      }`}
-    >
+    <header className="fixed top-0 left-0 right-0 z-50 bg-secondary shadow-md">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <div className="flex items-center space-x-3">
             <img src={logo} alt="Eletrotec" className="h-12 w-auto" />
-            <span className="text-xl font-bold text-foreground">Eletrotec</span>
+            <span className="text-xl font-bold text-white">Eletrotec</span>
           </div>
 
           <nav className="hidden md:flex items-center space-x-8">
             <button
               onClick={() => scrollToSection("inicio")}
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-primary transition-colors font-medium"
             >
               Início
             </button>
             <button
               onClick={() => scrollToSection("sobre")}
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-primary transition-colors font-medium"
             >
               Sobre
             </button>
             <button
               onClick={() => scrollToSection("servicos")}
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-primary transition-colors font-medium"
             >
               Serviços
             </button>
             <button
               onClick={() => scrollToSection("contato")}
-              className="text-foreground hover:text-primary transition-colors font-medium"
+              className="text-white hover:text-primary transition-colors font-medium"
             >
               Contato
             </button>
@@ -79,7 +75,7 @@ const Header = () => {
           </nav>
 
           <button
-            className="md:hidden text-foreground"
+            className="md:hidden text-white"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
           >
@@ -88,29 +84,29 @@ const Header = () => {
         </div>
 
         {isMobileMenuOpen && (
-          <nav className="md:hidden py-4 border-t border-border">
+          <nav className="md:hidden py-4 border-t border-white/20">
             <div className="flex flex-col space-y-4">
               <button
                 onClick={() => scrollToSection("inicio")}
-                className="text-foreground hover:text-primary transition-colors font-medium text-left"
+                className="text-white hover:text-primary transition-colors font-medium text-left"
               >
                 Início
               </button>
               <button
                 onClick={() => scrollToSection("sobre")}
-                className="text-foreground hover:text-primary transition-colors font-medium text-left"
+                className="text-white hover:text-primary transition-colors font-medium text-left"
               >
                 Sobre
               </button>
               <button
                 onClick={() => scrollToSection("servicos")}
-                className="text-foreground hover:text-primary transition-colors font-medium text-left"
+                className="text-white hover:text-primary transition-colors font-medium text-left"
               >
                 Serviços
               </button>
               <button
                 onClick={() => scrollToSection("contato")}
-                className="text-foreground hover:text-primary transition-colors font-medium text-left"
+                className="text-white hover:text-primary transition-colors font-medium text-left"
               >
                 Contato
               </button>
